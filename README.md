@@ -1,4 +1,4 @@
-# Wealth & Wallet Analytics Capstone
+# Wealth & Wallet Analytics
 
 A portfolio project analysing a synthetic Nigerian digital wealth-management platform using
 PostgreSQL, DBeaver and Power BI.
