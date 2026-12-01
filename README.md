@@ -49,7 +49,7 @@ wealth-wallet-analytics/
 - **Use Case 8:** The report showed ₦1.73bn cumulative net principal, 506 active investors,
   ₦953.70m net deposits and an 87.41% deposit success rate. The reported AUM is a cost-basis
   proxy (cumulative net principal), not market-valued AUM.
-- **Use Case 9 (corrected at 30 November 2026):** 56 enabled rules across 44 accounts were
+- **Use Case 9:** 56 enabled rules across 44 accounts were
   classified as card-related risk. Their combined weekly-equivalent amount was ₦1,720,371.74.
   A separate schedule check found 89 enabled rules with overdue next-run dates; 25 overlap with
   the card-risk group, while 64 have healthy card status and need separate schedule investigation.
