@@ -1,0 +1,7 @@
+*.pbix
+*.xlsx
+*.csv
+*.json
+*.ipynb_checkpoints/
+.env
+*.log
